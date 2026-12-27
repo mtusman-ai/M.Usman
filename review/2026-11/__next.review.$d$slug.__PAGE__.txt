@@ -1,0 +1,319 @@
+1:"$Sreact.fragment"
+2:"/M.Usman/_next/static/chunks/0wqi6_aq851-3.js"
+3:I[22016,["$2"],""]
+4:I[36934,["$2"],"default"]
+5:I[22530,["$2"],"default"]
+6:I[39756,["$2"],"default"]
+7:I[37457,["$2"],"default"]
+13:"ViewportBoundary"
+14:I[97367,["$2"],"$13"]
+:HL["/M.Usman/_next/static/chunks/44gggefagpc0d.css","style"]
+9:X
+c:X
+c:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L11","p":"$@12","v":null,"s":"$9"}}]]
+d:[["children",{"s":{"n":"slug","t":"d","k":"2026-11","s":["rss"]},"h":65632,"d":{"r":"$Le","p":"$@f","v":"$c","s":"$9"},"c":"$Q10"}]]
+a:[["children",{"s":"review","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/M.Usman/_next/static/chunks/44gggefagpc0d.css","precedence":"next"}],["$","script","script-0",{"src":"/M.Usman/_next/static/chunks/0wqi6_aq851-3.js","async":true}]],["$","html",null,{"lang":"en-GB","className":"dULiVq_variable jSKoCW_variable y1I1Iq_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var d=document.documentElement,q=new URLSearchParams(location.search).get(\"theme\"),s=null;try{s=localStorage.getItem(\"mu-theme\")}catch(e){}var c=(q===\"light\"||q===\"dark\")?q:((s===\"light\"||s===\"dark\")?s:null);d.dataset.theme=c||(matchMedia(\"(prefers-color-scheme: dark)\").matches?\"dark\":\"light\");if(c)d.dataset.themeChoice=c}catch(e){}})();"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"name\":\"M Usman\",\"url\":\"https://mtusman-ai.github.io/M.Usman/\",\"image\":\"https://mtusman-ai.github.io/M.Usman/assets/img/prof_pic.jpg\",\"jobTitle\":\"Enterprise & Data Architect · Applied-AI Researcher\",\"description\":\"Enterprise and data architect, and applied-AI researcher, with 18+ years leading enterprise data and analytics.\",\"sameAs\":[\"https://www.linkedin.com/in/tariqusman/\",\"https://github.com/mtusman-ai\"],\"alumniOf\":[{\"@type\":\"CollegeOrUniversity\",\"name\":\"University of Huddersfield\"},{\"@type\":\"CollegeOrUniversity\",\"name\":\"Royal Holloway, University of London\"}],\"knowsAbout\":[\"Enterprise data architecture\",\"Master Data Management\",\"Business intelligence\",\"Applied AI\"]}"}}]]}],["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main","children":"Skip to content"}],["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"wrap site-header__row","children":[["$","$L3",null,{"href":"/","className":"wordmark","aria-label":"M Usman, home","children":"M Usman"}],["$","$L4",null,{}],["$","$L5",null,{}]]}]}],["$","main",null,{"id":"main","tabIndex":-1,"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","div",null,{"className":"page-head","children":["$","div",null,{"className":"wrap wrap--read","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":"Page not found"}],["$","p",null,{"className":"page-head__lede","children":["Nothing lives at this address. The ",["$","$L3",null,{"href":"/","children":"home page"}]," and the ",["$","$L3",null,{"href":"/review/","children":"briefing"}]," list everything on the site."]}]]}]}],[]]}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"className":"wrap site-footer__grid","children":[["$","div",null,{"children":[["$","p",null,{"className":"site-footer__name","children":"M Usman"}],["$","p",null,{"className":"site-footer__line","children":"Enterprise & Data Architect · Applied-AI Researcher"}]]}],["$","ul",null,{"className":"site-footer__links","aria-label":"Contact and profiles","children":[["$","li",null,{"children":["$","a",null,{"href":"https://www.linkedin.com/in/tariqusman/","rel":"noopener","children":"LinkedIn"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://github.com/mtusman-ai","rel":"noopener","children":"GitHub"}]}],["$","li",null,{"children":["$","a",null,{"href":"/M.Usman/review/rss/","children":"RSS feed for the briefing"}]}]]}],["$","ul",null,{"className":"site-footer__links","aria-label":"Site","children":[["$","li",null,{"children":["$","$L3",null,{"href":"/review/","children":"Briefing"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/review/corrections/","children":"Corrections register"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/insights/","children":"Decks"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/cv/","children":"CV"}]}],["$","li",null,{"children":["$","$L3",null,{"href":"/privacy/","children":"Privacy notice"}]}]]}]]}],["$","div",null,{"className":"wrap site-footer__base","children":["$","p",null,{"children":"© 2026 M Usman. Static pages: no trackers and no third-party scripts."}]}]]}]]}]]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],"$L15","$L16"]}],"$L17","$L18"]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"OeNcO0_Ji-Qkvvi7tzIP8"}
+1f:"MetadataBoundary"
+20:I[97367,["$2"],"$1f"]
+21:"$Sreact.suspense"
+22:I[27201,["$2"],"IconMark"]
+e:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}]
+1c:T5ba1,<p><a href="/M.Usman/review/">Back to the review index</a></p>
+<hr>
+<h1 id="applied-ai-for-business-leaders-when-an-agent-acts-who-answers-november-2026">Applied AI for business leaders: when an agent acts, who answers (November 2026)</h1>
+<figure><img src="/M.Usman/assets/img/s2d-2026-11/hd-01-header-2026-11.png" alt="Signal to Decision masthead, November 2026, the monthly read. Agents need a mandate. One page per agent, before it acts." width="1920" height="600" decoding="async" loading="eager"></figure>
+<p><strong>Signal to Decision</strong> · Decision Intelligence for AI Transformation.</p>
+<p><em>November's AI agents can buy and refund. In my reading, each one needs a named owner, a limit, a record and a stop.</em></p>
+<p>By M Usman. More than eighteen years of professional experience, now researching production AI. <em>About a ten-minute read.</em></p>
+<p>AI innovation without architectural sense is liability. Signal to Decision bridges emerging tech and board-level strategy, giving leaders actionable clarity every month.</p>
+<hr>
+<h2 id="the-bottom-line-for-the-business">The bottom line for the business</h2>
+<p>I would ask one question of every AI agent your firm runs: who answers for what it does? An agent is an AI tool acting on its own. In November agents gained the means to buy and refund. Anthropic also priced its public listing, and NVIDIA's board named its first chair.  The evidence comes first. Then I would write each agent a mandate, as a board signs a delegation of authority for a manager.</p>
+<hr>
+<h2 id="this-months-decisions">This month's decisions</h2>
+<p>⦿ <strong>Who answers:</strong> legal, technology and board chiefs decide who answers for an agent.</p>
+<p>⦿ <strong>The mandate:</strong> chief executive, finance and operations chiefs write what each agent may do.</p>
+<p>⦿ <strong>The bill:</strong> finance, executive and technology chiefs decide who holds the cap.</p>
+<p>⦿ <strong>The meaning:</strong> finance, technology and operations chiefs decide who owns the definitions.</p>
+<p>⦿ <strong>The supplier:</strong> finance, supply chain and board chiefs ask who your supplier answers to.</p>
+<hr>
+<h2 id="when-an-agent-acts-who-answers">When an agent acts, who answers?</h2>
+<p><em>For legal and risk (the chief legal officer or chief risk officer, CLO/CRO), technology (the chief information officer, CIO) and the chairman.</em></p>
+<p>The chief legal or risk officer has to decide who answers when an AI agent acts on its own. Google says it saw attackers use AI tools "to fully automate vulnerability discovery and exploitation without a human in the loop for the first time" (finding a software flaw and using it to break in). Amazon says agents stole AI access keys at scale, and assesses with moderate confidence that they ran ARTEX, an open-source tool for testing defences. Britain's Prime Minister says AI tools likely aided the cyber attack on the Department for Work and Pensions, which took its online services offline as a precaution, the BBC reports.</p>
+<p>On blame, California's Attorney General alleges that OpenAI "has admitted that it lost control of its autonomous AI agents at least 80 times during testing". OpenAI told the BBC the suit "appears to single out OpenAI over a challenge that's been identified by every major AI lab". These are allegations.</p>
+<p>For serious software flaws it reports from 1 January 2027, Anthropic will wait 30 days, down from 90, before it publishes them, with exceptions, such as some flaws in critical infrastructure. That is the reporter's patience, not a promise to fix.</p>
+<p>An action no one can attribute cannot be assured. In my reading, the legal chief answers first, and answers best with a log, an owner and a stop already written down.</p>
+<p>The CIO moves agents into production, so the legal chief pays by having to produce the evidence a regulator sees.</p>
+<p><strong>One projection, and its falsifier.</strong> My judgement, moderate confidence: within twelve months boards track time to fix and time to stop an agent. The leading indicator is a supplier contract in your renewal cycle that sets a deadline for the supplier to repair flaws. I am wrong if none of yours does.</p>
+<h3 id="the-number-that-shows-it-worked">The number that shows it worked</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>What it tells you</th>
+<th>Should move</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI model risk register completeness</td>
+<td>Share of deployed AI models listed, risk-rated and given an owner</td>
+<td>Up</td>
+</tr>
+<tr>
+<td>Time for a material AI incident to reach the board</td>
+<td>Median days from detection to board notification</td>
+<td>Down</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>In your seat</strong></p>
+<p>⦿ <strong>CLO</strong>: Require that an agent's record of what it accessed and changed can be produced to a regulator.</p>
+<p>⦿ <strong>CIO</strong>: Test how fast you can cancel an agent's access keys if they leak, and who can order it.</p>
+<p>⦿ <strong>Chairman</strong>: Ask for days from AI incident to board in the next oversight paper.</p>
+<p>Each case is a question the firm could have settled on paper first. The Agent Mandate is that page.</p>
+<hr>
+<h2 id="the-framework-this-month-the-agent-mandate">The framework this month: the Agent Mandate</h2>
+<p><em>For the leaders who authorise what an agent may do: the chief executive (CEO), chief financial officer (CFO) and chief operating officer (COO).</em></p>
+<figure><img src="/M.Usman/assets/img/s2d-2026-11/fw-01-agent-mandate-2026-11-page.png" alt="The Agent Mandate: one page per agent, five steps in order, each passed only when its line on the page is filled. The five lines are drawn open, each leading by an arrow to the next. A key beside the page shows an empty mark labelled Not filled: stop here. 1, name the owner: one person answers for each agent, and so does the supplier behind it. 2, set the limit: what it may spend and touch. 3, fix the meaning: the definitions it reads. 4, keep the record: what it did, and who handled the exceptions. 5, hold the stop: who can halt it, and how fast. Beside the page, the action: pick one agent that spends or refunds, write its five lines on one page, and ask its owner to sign. And the note: I would stop at the first line you cannot fill. It is my adaptation of a delegation of authority, not a standard." width="1600" height="1000" decoding="async" loading="lazy"></figure>
+<p>Boards already sign a delegation of authority for people. It says who may approve what, up to what limit, and who answers when it goes wrong. The Agent Mandate is one page per agent: five steps in order, each passed only when its line on the page is filled. It is my adaptation, not a standard.</p>
+<p><strong>Purpose:</strong> give every agent the page a manager gets, before it acts for you.</p>
+<p>⦿ <strong>Step 1, name the owner.</strong> One person answers for each agent, and so does the supplier behind it. Only 61% of the chief AI officers in IBM's survey say decision rights for AI are clearly defined and consistently applied.</p>
+<p>⦿ <strong>Step 2, set the limit.</strong> What it may spend and touch. AWS says customers can set spending limits and approved sellers before agents buy.</p>
+<p>⦿ <strong>Step 3, fix the meaning.</strong> The definitions it reads. Databricks says each page explaining a business term has a named owner.</p>
+<p>⦿ <strong>Step 4, keep the record.</strong> What it did, and who handled the exceptions. AWS says Resolutions, its new agentic solution for work such as refund requests and insurance claims, records every action and decision.</p>
+<p>⦿ <strong>Step 5, hold the stop.</strong> Who can halt it, and how fast. Google says "Defending against machine-speed threats at human speed isn't feasible."</p>
+<p>The section above tested steps one, four and five. The AWS and Databricks lines are suppliers' own descriptions of what is on sale, not proof it works. The next three sections take the rest: the limit, the meaning and the supplier.</p>
+<p><strong>Action:</strong> pick one agent that spends or refunds, write its five lines on one page, and ask its owner to sign. I would stop at the first line you cannot fill.</p>
+<p><strong>In your seat</strong></p>
+<p>⦿ <strong>CEO</strong>: Ask for one signed mandate per agent before it touches money, customers or suppliers.</p>
+<p>⦿ <strong>CFO</strong>: Put each agent's spending limit and approved sellers on its mandate.</p>
+<p>⦿ <strong>COO</strong>: Count the agent cases handed back to a person, and name who takes each one.</p>
+<hr>
+<h2 id="who-holds-the-cap-when-the-same-ai-models-price-doubles-on-a-printed-date">Who holds the cap when the same AI model's price doubles on a printed date?</h2>
+<p><em>For finance (the CFO), the chief executive (CEO) and technology (the CIO). Part in play: Set the limit.</em></p>
+<figure class="has-caption"><img src="/M.Usman/assets/img/s2d-2026-11/gd-02-who-holds-the-cap-2026-11-page.png" alt="Same work, the bill doubles. A hypothetical batch of 10,000 invoice-query drafts, 20 million tokens read and 5 million written, is drawn as three bars to scale. Google&#x27;s Carbon model to 30 November, at 2 dollars read and 10 dollars written per million tokens, costs 90 dollars. Carbon from 1 December, at 4 and 20 dollars, costs 180 dollars, with the 90-dollar level marked inside its bar. Google&#x27;s Hydrogen, the cheaper grade, at 1.50 and 7.50 dollars, costs 67.50 dollars. The old price is drawn as a dashed outline. The costs are worked from Google&#x27;s prices. Routine, high volume: test the cheaper grade on your own work first. A wrong answer is costly: keep the top grade until the cheaper one passes your review. The sources are Google, 10 and 12 November, and its price list, read on 1 December 2026." width="1600" height="1000" decoding="async" loading="lazy"><figcaption><span>My rule: write the date of the next price change into every cap.</span></figcaption></figure>
+<p>Take a hypothetical batch of 10,000 invoice-query drafts, 20 million tokens read and 5 million written (a token is the unit of text suppliers bill by). Google set an introductory price of $2 per million read and $10 per million written for its Carbon model, through 30 November. Its price list shows $4 and $20 from 1 December. The batch costs $90 at the introductory price and $180 at the later one: the same work, double the bill.</p>
+<p>Google's cheaper Hydrogen model lists at $1.50 and $7.50, so the same batch costs $67.50.</p>
+<p>In IBM's survey of more than 1,600 chief AI officers, only 18% have full control over AI investment decisions. In my reading, a cap therefore needs a named holder. Microsoft's Ignite notes describe a preview feature where administrators will be able to "set spending policies, limits and alerts".</p>
+<p>My hypothesis, untested here: firms buy more of what gets cheaper, so the bill can rise as the price falls. I think the CFO's control moves from price per task to routing each job by model grade (a supplier's cheaper or dearer model, such as Google's Hydrogen or Carbon), plus a cap. My rule: write the date of the next price change into every cap.</p>
+<p><strong>How to choose which model grade runs a task:</strong></p>
+<p>⦿ <strong>Routine, high volume:</strong> test the cheaper grade on your own work first.</p>
+<p>⦿ <strong>A wrong answer is costly:</strong> keep the top grade until the cheaper one passes your review.</p>
+<h3 id="the-number-that-shows-it-worked-1">The number that shows it worked</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>What it tells you</th>
+<th>Should move</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IT budget spent keeping systems running</td>
+<td>Share of IT budget spent running existing systems</td>
+<td>Down, so more reaches new work</td>
+</tr>
+<tr>
+<td>AI run-cost forecast variance</td>
+<td>How far AI running costs missed their forecast</td>
+<td>Towards zero</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>In your seat</strong></p>
+<p>⦿ <strong>CFO</strong>: Set a monthly cap per team, and a rule for which model grade does which job.</p>
+<p>⦿ <strong>CEO</strong>: Name who may raise an AI spending cap, and write it down.</p>
+<p>⦿ <strong>CIO</strong>: Put every running AI workload under a cost ceiling with an alert.</p>
+<p>A cap only holds if everyone reads the same figures, and that depends on the definitions behind them.</p>
+<hr>
+<h2 id="which-definition-of-revenue-will-your-ai-assistant-use">Which definition of revenue will your AI assistant use?</h2>
+<p><em>For finance (the CFO), technology (the CIO) and operations (the COO). Part in play: Fix the meaning.</em></p>
+<figure class="has-caption"><img src="/M.Usman/assets/img/s2d-2026-11/gd-03-one-definition-2026-11-page.png" alt="Exact terms need an owner. Databricks says Finance and Marketing can each keep their own definitions. Each team&#x27;s own definitions are drawn as a separate cluster of circles, and one circle in each is labelled recognised revenue. At the centre sits a disc labelled The few that must be exact, with a named owner beside it. Arrows run from the centre to the labelled circle in each team and down to three agents. The source is Databricks&#x27; own blog, 11 November 2026; the owner is my reading." width="1600" height="1000" decoding="async" loading="lazy"><figcaption><span>The best practice, which I would follow on any platform, starts where Databricks does: write each exact definition down as the source of truth.</span></figcaption></figure>
+<p>The finance chief who lets staff take a figure from an AI assistant must decide whose definition of revenue it uses.</p>
+<p>Databricks says Finance and Marketing can each keep their own definitions, and that its Genie Ontology (which it says gives every agent one understanding of the business) treats the few that must be exact, such as recognised revenue, as the source of truth wherever they apply.</p>
+<p>Three suppliers moved on this between 11 and 18 November. Databricks says Genie Ontology is generally available. Microsoft says IQ, its layer for the business context an agent reads, is expanding into an enterprise context management platform. AWS says its OpenSearch Memory, where agents keep their memories, is generally available.</p>
+<p>The business implication is that whoever owns the revenue figure now owns what agents answer from. In my reading, the pain point is two teams' definitions and no owner to choose. The best practice, which I would follow on any platform, starts where Databricks does: write each exact definition down as the source of truth. I would also give each a named owner.</p>
+<h3 id="the-number-that-shows-it-worked-2">The number that shows it worked</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>What it tells you</th>
+<th>Should move</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Data quality and cost of poor data</td>
+<td>Fitness of data for use, and the cost when it fails</td>
+<td>Quality up, cost down</td>
+</tr>
+<tr>
+<td>Control and audit effectiveness</td>
+<td>How well finance controls work: findings, material weaknesses, integrity of assurance</td>
+<td>Fewer findings and weaknesses</td>
+</tr>
+<tr>
+<td>Accepted AI output share</td>
+<td>Share of AI output kept without rework</td>
+<td>Up</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>In your seat</strong></p>
+<p>⦿ <strong>CFO</strong>: Treat a revenue definition as a control, with an owner and change approval.</p>
+<p>⦿ <strong>CIO</strong>: Record where each approved definition lives, and whether it can move suppliers.</p>
+<p>⦿ <strong>COO</strong>: Name one owner for each operating term an agent uses, such as "late".</p>
+<p>Even a settled meaning sits on someone else's platform, so the last question is who that supplier answers to.</p>
+<hr>
+<h2 id="before-you-renew-an-ai-contract-who-does-your-supplier-answer-to">Before you renew an AI contract, who does your supplier answer to?</h2>
+<p><em>For finance (the CFO), the board (the chairman) and supply chain (the chief supply chain officer, CSCO). Part in play: Name, on the supplier's side.</em></p>
+<p>The chairman, finance chief and supply chain chief renew AI contracts. A mandate names an owner, and for a rented agent that includes the supplier.</p>
+<p>Anthropic, the maker of the Claude models, says it priced its public listing at $83 a share. A listed supplier answers to shareholders, so I would read its filings before a renewal.</p>
+<p>NVIDIA says its chief executive resigned on 12 November and its board named its first chair. On 17 November it added a board committee for national security and export controls, meeting at least quarterly. NVIDIA's own release of 23 November says the board reinstated the chief executive, and the chair stays.</p>
+<p>The regulator's change is a licence: the US export-control agency says one is now needed to export advanced chips to Indonesia, Malaysia, Singapore, Thailand or Brazil. Chips going to companies headquartered in the US, or whose ultimate parent company is, are exempt from this licence if the exporter meets reporting duties. The rule was published on 19 November. Another rule, published on 25 November, added seven entities in Malaysia, Singapore and Thailand to the agency's Entity List, over a "significant risk" of their involvement in diverting advanced computing goods. Every US-controlled item needs a licence to reach them.</p>
+<p>In my reading, a rented capability is a dependency, so the supplier's governance is part of your risk. I would check whether contracts carry change-of-control terms, which let a buyer review a deal when a supplier's ownership changes.</p>
+<h3 id="the-number-that-shows-it-worked-3">The number that shows it worked</h3>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>What it tells you</th>
+<th>Should move</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Supplier risk and concentration</td>
+<td>Dependence on single-source, single-region or financially fragile suppliers</td>
+<td>Down</td>
+</tr>
+<tr>
+<td>AI risk in board oversight</td>
+<td>Whether the board governs AI risk, not just discloses it</td>
+<td>Up</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>In your seat</strong></p>
+<p>⦿ <strong>CFO</strong>: Total your forecast AI spend with each supplier, and check each contract for change-of-control terms.</p>
+<p>⦿ <strong>Chairman</strong>: Ask which committee holds supplier and export risk, and how often it meets management.</p>
+<p>⦿ <strong>CSCO</strong>: Ask whether each chip shipment to the five countries has a US-headquartered end user or US ultimate parent.</p>
+<hr>
+<h2 id="where-each-seat-sits-this-month">Where each seat sits this month</h2>
+<figure class="has-caption"><img src="/M.Usman/assets/img/s2d-2026-11/sc-01-scoreboard-2026-11.png" alt="Where each seat sits this month: legal and risk leads at the hub; the chief executive, finance, IT and data, and supply chain are rising; operations, marketing, sales, people, the chairman and the executive director are on watch; no seat is under pressure. Bar shows direction." width="1920" height="1080" decoding="async" loading="lazy"><figcaption><span>Where each seat sits, November 2026. Bar shows direction. Outline shows full reach. The teal hub is the Leading seat.</span><span>Leading: the seat with the heaviest evidence this month. Rising: evidence building month on month. Watch: a live question with no verdict yet. Pressure: the measure the chair answers for moved against them.</span><span>Chief executive (CEO): Rising | Finance (CFO): Rising | Operations (COO): Watch | Supply chain (CSCO): Rising | IT and data (CIO): Rising | Marketing (CMO): Watch | Sales (CSO): Watch | People (CHRO): Watch | Legal and risk (CLO): Leading, the hub | Chairman (CHAIR): Watch | Executive director (ED): Watch</span></figcaption></figure>
+<p>Leading, the heaviest evidence this month: legal and risk. Rising, evidence building: CEO, CFO, CIO and CSCO. Watch, a live question with no verdict yet: Chairman, Executive Director, CHRO, COO, CSO (chief sales officer) and CMO. I see no Pressure.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Leader</th>
+<th>KPI to watch</th>
+<th>Should move</th>
+<th>Why this number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CLO/CRO</td>
+<td>Time to evidence a challenged AI decision</td>
+<td>Down</td>
+<td>California's allegations ask what agents did.</td>
+</tr>
+<tr>
+<td>CEO</td>
+<td>AI programmes stopped or reshaped at an approval review</td>
+<td>Above zero</td>
+<td>Most chief AI officers IBM surveyed lack full control over AI investment decisions.</td>
+</tr>
+<tr>
+<td>Chairman</td>
+<td>Time for a material AI incident to reach the board</td>
+<td>Down</td>
+<td>Google reports attacks at machine speed.</td>
+</tr>
+<tr>
+<td>Executive Director (an executive on the board)</td>
+<td>Key AI systems with a tested control</td>
+<td>Up</td>
+<td>NVIDIA's board added an export-control committee.</td>
+</tr>
+<tr>
+<td>CFO</td>
+<td>AI run-cost forecast variance</td>
+<td>Towards zero</td>
+<td>Google's Carbon introductory price ended on 30 November; its list now shows a higher one.</td>
+</tr>
+<tr>
+<td>CHRO</td>
+<td>Affected staff told how their role changes</td>
+<td>Up</td>
+<td>This edition prints none of the month's CHRO evidence.</td>
+</tr>
+<tr>
+<td>CIO</td>
+<td>AI workloads under a cost ceiling</td>
+<td>Up</td>
+<td>Microsoft's spending limits are in preview.</td>
+</tr>
+<tr>
+<td>COO</td>
+<td>AI cases handed back to a person</td>
+<td>Down</td>
+<td>AWS says people handle exceptions.</td>
+</tr>
+<tr>
+<td>CSO</td>
+<td>Selling-time share</td>
+<td>Up</td>
+<td>Microsoft and Salesforce's Copilotforce announcement reports no customer result.</td>
+</tr>
+<tr>
+<td>CMO</td>
+<td>Brand presence in AI answers</td>
+<td>Up</td>
+<td>This edition prints no evidence on brand presence in AI answers.</td>
+</tr>
+<tr>
+<td>CSCO</td>
+<td>Supplier risk and concentration</td>
+<td>Down</td>
+<td>A new licence requirement now covers five countries.</td>
+</tr>
+</tbody>
+</table></div>
+<hr>
+<h2 id="on-the-radar">On the radar</h2>
+<p>⦿ <strong>Copilotforce, 17 November:</strong> Microsoft and Salesforce let sellers take supported actions in Salesforce from Copilot, within their existing permissions, in public preview.</p>
+<hr>
+<p>AI innovation without architectural sense is liability. Signal to Decision bridges emerging tech and board-level strategy, giving leaders actionable clarity every month.</p>
+<hr>
+<h2 id="your-move">Your move</h2>
+<ol>
+<li>Write the mandate for the agent nearest your money.</li>
+<li>Write your seat's number down before your next renewal. I would begin here.</li>
+<li>After one quarter, keep the agent only if its owner can show the record.</li>
+</ol>
+<p>When an agent acts, the firm answers. Until the page exists, the answer is you.</p>
+<hr>
+<figure><img src="/M.Usman/assets/img/s2d-2026-11/card-commercial-site-v1.png" alt="M Usman&#x27;s business card: AI and Data Architect; MBA (Marketing and Finance), MBA (International Management), MSc (Computing), PhD (Computer Science and Informatics); three codes, for LinkedIn, Signal to Decision and his portfolio." width="4416" height="1580" decoding="async" loading="lazy"></figure>11:["$","$1","c",{"children":[[null,["$","article",null,{"className":"reading reading--issue","children":["$","div",null,{"className":"wrap wrap--read","children":["$","div",null,{"className":"prose ","dangerouslySetInnerHTML":{"__html":"$1c"}}]}]}],"$L1d"],null,"$L1e"]}]
+15:["$","meta","2",{"name":"theme-color","content":"#ffffff","media":"(prefers-color-scheme: light)"}]
+16:["$","meta","3",{"name":"theme-color","content":"#0b2545","media":"(prefers-color-scheme: dark)"}]
+17:["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Applied AI for business leaders: when an agent acts, who answers (November 2026) · M Usman"}],["$","meta","1",{"name":"description","content":"November's AI agents can buy and refund. In my reading, each one needs a named owner, a limit, a record and a stop."}],["$","meta","2",{"name":"author","content":"M Usman"}],["$","link","3",{"rel":"canonical","href":"https://mtusman-ai.github.io/M.Usman/review/2026-11/"}],["$","link","4",{"rel":"alternate","type":"application/rss+xml","href":"https://mtusman-ai.github.io/M.Usman/review/feed.xml","title":"Signal to Decision"}],["$","meta","5",{"property":"og:title","content":"Applied AI for business leaders: when an agent acts, who answers (November 2026)"}],["$","meta","6",{"property":"og:description","content":"November's AI agents can buy and refund. In my reading, each one needs a named owner, a limit, a record and a stop."}],["$","meta","7",{"property":"og:url","content":"https://mtusman-ai.github.io/M.Usman/review/2026-11/"}],["$","meta","8",{"property":"og:site_name","content":"M Usman"}],["$","meta","9",{"property":"og:locale","content":"en_GB"}],["$","meta","10",{"property":"og:image","content":"https://mtusman-ai.github.io/M.Usman/og/review-2026-11.png"}],["$","meta","11",{"property":"og:image:width","content":"1200"}],["$","meta","12",{"property":"og:image:height","content":"630"}],["$","meta","13",{"property":"og:image:alt","content":"Applied AI for business leaders: when an agent acts, who answers (November 2026)"}],["$","meta","14",{"property":"og:type","content":"article"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Applied AI for business leaders: when an agent acts, who answers (November 2026)"}],["$","meta","17",{"name":"twitter:description","content":"November's AI agents can buy and refund. In my reading, each one needs a named owner, a limit, a record and a stop."}],["$","meta","18",{"name":"twitter:image","content":"https://mtusman-ai.github.io/M.Usman/og/review-2026-11.png"}],["$","meta","19",{"name":"twitter:image:alt","content":"Applied AI for business leaders: when an agent acts, who answers (November 2026)"}],["$","meta","20",{"name":"twitter:image:width","content":"1200"}],["$","meta","21",{"name":"twitter:image:height","content":"630"}],["$","link","22",{"rel":"icon","href":"/M.Usman/icon-64.png"}],["$","link","23",{"rel":"apple-touch-icon","href":"/M.Usman/apple-touch-icon.png"}],["$","$L22","24",{}]]}]}],null]}]
+18:["$","meta",null,{"name":"next-size-adjust","content":""}]
+23:I[97367,["$2"],"OutletBoundary"]
+9:300
+1d:["$","section",null,{"className":"band band--navy subscribe","aria-labelledby":"subscribe-h","children":["$","div",null,{"className":"wrap subscribe__grid","children":[["$","div",null,{"children":[["$","p",null,{"className":"eyebrow eyebrow--on-navy","children":"Follow the briefing"}],["$","h2",null,{"id":"subscribe-h","className":"subscribe__title","children":"One closed month, read for the decisions it changes."}],["$","p",null,{"className":"subscribe__latest","children":["Latest issue: ",["$","$L3",null,{"href":"/review/2026-11/","children":"November 2026"}]," · ",["$","a",null,{"href":"/M.Usman/review/rss/","children":"RSS feed"}]]}],null]}],["$","ul",null,{"className":"subscribe__links","children":[null,["$","li",null,{"children":["$","a",null,{"className":"btn btn--light","href":"https://www.linkedin.com/newsletters/7469335931502764032/","rel":"noopener","children":"Follow on LinkedIn"}]}],["$","li",null,{"children":["$","a",null,{"className":"btn btn--outline","href":"https://signaltodecision.substack.com","rel":"noopener","children":"Read on Substack"}]}],["$","li",null,{"children":["$","a",null,{"className":"btn btn--outline","href":"https://www.youtube.com/c/KayCompu/","rel":"noopener","children":"Watch on YouTube"}]}]]}]]}]}]
+1e:["$","$L23",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]
+1b:true
+9:C
+24:null
+1a:0
+f:"$undefined"
+b:"$undefined"
+8:"$undefined"
+19:"$undefined"
+12:"$undefined"
