@@ -1,0 +1,185 @@
+# Structured CV data for the al-folio /cv page (RenderCV format; cv_format: rendercv).
+cv:
+  name: M Usman
+  label: Enterprise & Data Architect · Applied-AI Researcher
+  email: mt_usman@outlook.com
+  location: West Yorkshire, UK
+  image: ""
+  summary: >
+    Enterprise and data architect, and applied-AI researcher, with 18+ years leading
+    enterprise data and analytics across MENA FMCG (Nestlé, Masafi, IFFCO, Emirate Service):
+    Oracle and SAP ERP programmes, Master Data Management, and end-to-end BI on Tableau and
+    QlikView. PhD research in real-time scheduling for heterogeneous cloud.
+    Available for senior data-architecture, data-and-AI-strategy, and applied-AI roles in the
+    UK.
+
+  social_networks:
+    - network: LinkedIn
+      username: tariqusman
+    - network: GitHub
+      username: mtusman-ai
+
+  sections:
+    Education:
+      - institution: University of Huddersfield
+        location: Huddersfield, UK
+        area: Computer Science (Heterogeneous Cloud & Machine Learning)
+        studyType: PhD
+        start_date: 2023-01
+        end_date: present
+        highlights:
+          - "Research in real-time scheduling for heterogeneous cloud."
+          - "Thesis submitted; viva pending."
+      - institution: University of Huddersfield
+        location: Huddersfield, UK
+        area: Computing
+        studyType: MSc
+        start_date: 2020-12
+        end_date: 2022-03
+        score: Distinction
+      - institution: Royal Holloway, University of London
+        location: London, UK
+        area: International Management
+        studyType: MBA
+        start_date: 2013-04
+        end_date: 2015-10
+      - institution: Bahauddin Zakariya University
+        location: Pakistan
+        area: Marketing & Finance
+        studyType: MBA
+        start_date: 2001
+        end_date: 2003
+      - institution: BCS, The Chartered Institute for IT
+        area: Student Member
+        studyType: Membership
+        start_date: 2021
+        end_date: present
+      - institution: IEEE, Institute of Electrical and Electronics Engineers
+        area: Student Member
+        studyType: Membership
+        start_date: 2023
+        end_date: present
+      - institution: Bright Network
+        location: Virtual, UK
+        area: Internship Experience UK (IEUK) 2025, Technology & Engineering
+        studyType: Professional development
+        date: July 2025
+        highlights:
+          - "Competitive four-day virtual internship in July 2025: employer-led skills sessions, a technology deep-dive, and a set project."
+          - "Completed the technology skills project, producing a six-month product roadmap for a wellness-app case study, with RICE / MoSCoW prioritisation, technology-stack selection, and success metrics. Certificate of completion issued."
+
+    Experience:
+      - company: University of Huddersfield
+        position: Doctoral Researcher
+        location: Huddersfield, UK
+        start_date: 2023-01
+        end_date: present
+        highlights:
+          - "Research in real-time scheduling for heterogeneous cloud."
+          - "Co-author, Springer book chapter, Introduction to AI Enabled Industrial Internet of Things (Springer Handbook of IIoT), accepted for publication."
+      - company: University of Huddersfield
+        position: Teaching Assistant
+        location: Huddersfield, UK
+        start_date: 2022-09
+        end_date: present
+        highlights:
+          - "Deliver postgraduate MSc labs and lectures in Large Databases and Data Mining."
+          - "Mentor MSc dissertation students."
+      - company: Mid Yorkshire Teaching NHS Trust — Dewsbury & District Hospital
+        position: Patient Liaison Support Volunteer (PALS)
+        location: Dewsbury, UK
+        start_date: 2025-04
+        end_date: 2025-12
+        highlights:
+          - "Supported ward information flow, answered visitor queries, and assisted with repatriation of patient property."
+      - company: Emirate Service
+        position: Sales & Marketing Leader
+        location: Dubai, UAE
+        start_date: 2018-04
+        end_date: 2020-12
+        highlights:
+          - "Exceeded revenue targets by 10%; grew sales volume by 60% through analytics-driven distribution and activations."
+          - "Built and executed a go-to-market strategy for food and non-food portfolios, delivering a 25% sales increase within one year."
+          - "Implemented CRM and e-commerce platforms; integrated digital marketing and sales-automation pipelines."
+      - company: IFFCO Group
+        position: Sales & Customer Marketing Manager
+        location: UAE
+        start_date: 2009-11
+        end_date: 2018-03
+        highlights:
+          - "Managed an FMCG portfolio with AED 3B+ annual revenue, delivering approximately 21% CAGR over 7 years."
+          - "3-year route-to-market strategy boosted regional sales by 32% and profits by 19%."
+          - "Led the Oracle ERP programme (Fujitsu SI): Oracle CRM, WMS, OTM, and Demantra; authored specs, owned UAT, drove change management across GCC and Levant."
+          - "Designed the enterprise analytics suite on Tableau and QlikView, end to end; implemented Master Data Management and data-nomenclature standards."
+          - "Led and mentored a sales team of 50+; doubled sales in key regions (+107% YoY)."
+      - company: Masafi LLC
+        position: Planning & Customer Service Head
+        location: UAE
+        start_date: 2008-07
+        end_date: 2009-10
+        highlights:
+          - "Designed and implemented the S&OP process; managed nationwide distribution, export logistics, demand-supply planning, and warehouse infrastructure."
+          - "Contributed to Oracle ERP implementation (local SI): WMS, Transportation, and Demantra, alongside SAP HANA and BI for analytics."
+      - company: Nestlé
+        position: Head of Distribution
+        location: Pakistan
+        start_date: 2004-06
+        end_date: 2008-07
+        highlights:
+          - "Led nationwide distribution development for Nestlé Pakistan; introduced infrastructure and analytics that became a regional benchmark for distribution performance."
+          - "Contributed to the SAP rollout (IBM SI): Distribution, WMS, Transportation, SAP HANA, and BI."
+          - "Managed CAPEX and OPEX budgets with bottom-up performance tracking."
+
+    Projects:
+      - name: "sentiment-rag-service"
+        summary: >
+          End-to-end NLP service: a sentiment classifier extended with a
+          retrieval-augmented-generation (RAG) layer, served behind a containerised
+          FastAPI API with CI. Served baselines 0.768 (Naïve Bayes) and 0.834 (VADER)
+          on the public NLTK twitter_samples set.
+      - name: "timeseries-forecasting"
+        summary: >
+          Direct multi-horizon forecasting on the public ETTh1 benchmark, served behind
+          an API with CI; an honest back-test shows gradient boosting leading at short
+          horizons (1h, 6h) and persistence and seasonal baselines stronger from 12h out.
+      - name: "heart-failure-clinical-ml (R)"
+        summary: >
+          Reproducible R/tidymodels mortality prediction on the UCI Heart Failure Clinical
+          Records set; admission-only random forest ROC AUC 0.730, with explicit leakage handling.
+      - name: "heart-failure-clinical-ml-py"
+        summary: >
+          The scikit-learn companion and a Data Mining teaching example; admission-only
+          random forest ROC AUC 0.817 (10-fold cross-validation mean 0.771).
+
+    Publications:
+      - title: Introduction to AI Enabled Industrial Internet of Things
+        authors:
+          - M Usman
+          - Clay Palmeira
+          - Minsi Chen
+        publisher: Springer Handbook of Industrial Internet of Things (book chapter)
+        summary: "Accepted for publication; in production."
+
+    Skills:
+      - name: Programming & Data
+        keywords: "Python (Pandas, NumPy, scikit-learn, TensorFlow, PyTorch); R; SQL (MySQL, PostgreSQL)"
+      - name: Cloud & MLOps
+        keywords: "AWS, GCP, Azure; heterogeneous CPU+GPU+FPGA; Docker, Linux, Git"
+      - name: Modelling & ML
+        keywords: "Classification, regression, time-series, deep learning; simulation (SimPy)"
+      - name: NLP & Text Analytics
+        keywords: "Sentiment analysis (TextBlob, VADER, SentiWordNet; SVM, Naïve Bayes, LR, RF; BERT, BiLSTM, GRU); retrieval-augmented generation (RAG, served); word embeddings (TF-IDF, Word2Vec, Doc2Vec); named-entity extraction; knowledge-graph construction; SMOTE"
+      - name: BI & Visualisation
+        keywords: "Tableau, QlikView, Power BI, Matplotlib/Seaborn; advanced Excel (Power Pivot)"
+      - name: Enterprise
+        keywords: "Oracle ERP (CRM, WMS, OTM, Demantra) at IFFCO with Fujitsu SI; Oracle (WMS, Transportation, Demantra) plus SAP HANA and BI at Masafi; SAP (Distribution, WMS, Transportation, HANA, BI) at Nestlé with IBM SI"
+      - name: Domain & Leadership
+        keywords: "Go-to-market and route-to-market strategy; CRM and ERP implementation; Master Data Management; forecasting and budgeting; P&L accountability; cross-functional team leadership (50+); cross-cultural execution (MENA, UAE, Pakistan)"
+
+    Languages:
+      - name: English
+        summary: Fluent
+      - name: Urdu
+        summary: Native
+      - name: Arabic
+        summary: Basic
